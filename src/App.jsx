@@ -5,6 +5,7 @@ import ErrorPage from "./pages/ErrorPage";
 import DashboardPage from "./pages/Dashboard";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import { Link } from "react-router-dom";
+import BalancePage from "./pages/Balance";
 
 function App() {
   const myRouter = createBrowserRouter([
@@ -20,6 +21,10 @@ function App() {
     {
       path: "/register",
       element: <SignUp />,
+    },
+    {
+      path: "/balance",
+      element: <BalancePage />,
     },
   ]);
 
