@@ -2,7 +2,7 @@
 @import "tailwindcss";
 
 html {
-    font-size: 75%;
+  font-size: 75%;
 }
 
 @theme {
@@ -24,4 +24,24 @@ html {
   --color-special-mainBg: #f4f5f7;
   --color-special-green: #4daf6e;
   --color-special-red: #e73d1c;
+}
+
+.theme-green {
+  --color-primary: #299d91;
+}
+
+.theme-blue {
+  --color-primary: #1e90ff;
+}
+
+.theme-purple {
+  --color-primary: #6a5acd;
+}
+
+.theme-pink {
+  --color-primary: #db7093;
+}
+
+.theme-brown {
+  --color-primary: #8b4513;
 }

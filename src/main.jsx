@@ -10,9 +10,13 @@ import AtomCard from "./latihan/atoms/AtomCard.jsx";
 import PageLogin from "./latihan/pages/PageLogin.jsx";
 import PageRegister from "./latihan/pages/PageRegister.jsx";
 import PageDashboard from "./latihan/pages/PageDashboard.jsx";
+import Parent from "./latihan/Parent.jsx";
+import { ThemeContextProvider } from "./context/themeContext.jsx";
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <App />
+    <ThemeContextProvider>
+      <App />
+    </ThemeContextProvider>
   </StrictMode>,
 )
