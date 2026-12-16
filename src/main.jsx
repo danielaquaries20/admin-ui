@@ -12,11 +12,14 @@ import PageRegister from "./latihan/pages/PageRegister.jsx";
 import PageDashboard from "./latihan/pages/PageDashboard.jsx";
 import Parent from "./latihan/Parent.jsx";
 import { ThemeContextProvider } from "./context/themeContext.jsx";
+import Form from "./latihan/Form.jsx";
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <ThemeContextProvider>
+    {/* <ThemeContextProvider>
       <App />
-    </ThemeContextProvider>
+    </ThemeContextProvider> */}
+    
+    <Form />
   </StrictMode>,
 )
